@@ -127,8 +127,8 @@
     <path d="M48 228.5 L53.5 233.5 L48 238.5" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="63" y="238" class="mono" font-size="13">
       <tspan fill="#58a6ff">@jeremyjacc</tspan>
-      <tspan fill="#484f58">  ·  </tspan>
-      <tspan fill="#8b949e">Construyendo software limpio y soluciones reales</tspan>
+      <tspan fill="#484f58">   </tspan>
+      <tspan fill="#8b949e"></tspan>
     </text>
 
     <g transform="translate(746, 158)">
