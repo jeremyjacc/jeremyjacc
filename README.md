@@ -14,7 +14,7 @@ estado: "Aprendiendo cosas nuevas cada día"
 ```
 
 <div align="center">
-  <h3>Tecnologías y herramientas</h3>
+  <h3>Tecnologías y herramientas que estoy aprendiendo</h3>
   <sub><b>Lenguajes</b></sub><br>
   <img src="https://skillicons.dev/icons?i=py,js,ts,html,css&theme=dark" alt="Lenguajes" /><br>
   <sub><b>Frameworks y Librerías</b></sub><br>
