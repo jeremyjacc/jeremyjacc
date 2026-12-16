@@ -117,8 +117,8 @@
     </text>
 
     <text x="48" y="182" class="mono" font-size="16" font-weight="500">
-      <tspan fill="#e6edf3">Software Developer</tspan>
-      <tspan fill="#38bdf8">  //  </tspan>
+      <tspan fill="#e6edf3"> </tspan>
+      <tspan fill="#38bdf8">   </tspan>
       <tspan fill="#93c5fd">Estudiante de Ingeniería</tspan>
     </text>
 
